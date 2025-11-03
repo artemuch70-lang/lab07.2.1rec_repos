@@ -1,0 +1,7 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+D:\програмування\Алгоритмізація та програмовання\Лабораторна робота №7.2.1 it\Лабораторна робота №7.2.1 it.cpp(20,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library D:\програмування\Алгоритмізація та програмовання\Лабораторна робота №7.2.1 it\x64\Debug\UnitTest1.lib and object D:\програмування\Алгоритмізація та програмовання\Лабораторна робота №7.2.1 it\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> D:\програмування\Алгоритмізація та програмовання\Лабораторна робота №7.2.1 it\x64\Debug\UnitTest1.dll
